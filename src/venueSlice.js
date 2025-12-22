@@ -4,6 +4,7 @@ import { createSlice } from "@reduxjs/toolkit";
 export const venueSlice = createSlice({
   name: "venue",
   initialState: [
+    /* Room */
     {
       img: "https://pixabay.com/images/download/chairs-2181916_640.jpg",
       name: "Conference Room (Capacity:15)",
@@ -34,7 +35,6 @@ export const venueSlice = createSlice({
       cost: 1100,
       quantity: 0,
     },
-  
   ],
   reducers: {
    
@@ -52,6 +52,8 @@ export const venueSlice = createSlice({
         state[index].quantity--;
       }
     },
+
+
   },
 });
 
