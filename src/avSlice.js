@@ -5,10 +5,10 @@ export const avSlice = createSlice({
   initialState: [
      /* Add on */
     {
-    img: "https://pixabay.com/images/download/business-20031_640.jpg",
-    name: "Projectors",
-    cost: 200,
-    quantity: 0,
+        img: "https://pixabay.com/images/download/business-20031_640.jpg",
+        name: "Projectors",
+        cost: 200,
+        quantity: 0,
     },
     {
         img: "https://pixabay.com/images/download/speakers-4109274_640.jpg",
@@ -28,7 +28,6 @@ export const avSlice = createSlice({
         cost: 80,
         quantity: 0,
     },
-
     {
         img: "https://pixabay.com/images/download/signpost-235079_640.jpg",
         name: "Signage",
